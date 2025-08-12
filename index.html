@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Clothing Shop</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/btquanao.css">
+</head>
+<body>
+
+<div class="container py-5">
+  <h2 class="fw-bold mb-4">Clothing</h2>
+  <p id="result-count">Loading products...</p>
+
+  <!-- Sorting dropdown -->
+  <div class="mb-4">
+    <select class="form-select w-auto" id="sort">
+      <option value="">Default sorting</option>
+      <option value="price-asc">Sort by price: low to high</option>
+      <option value="price-desc">Sort by price: high to low</option>
+    </select>
+  </div>
+
+  <!-- Product grid -->
+  <div class="row" id="product-list"></div>
+
+  <!-- Pagination -->
+  <nav class="mt-4">
+    <ul class="pagination justify-content-center" id="pagination"></ul>
+  </nav>
+</div>
+
+<script src="js/btquanao.js"></script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+.card-title {
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.card-text {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.price {
+  font-weight: bold;
+  color: #000;
+}
+
+.old-price {
+  text-decoration: line-through;
+  color: red;
+  margin-right: 5px;
+}
+
+.rating {
+  color: #f5b50a;
+}
